@@ -3,37 +3,37 @@
     "data-aarch64-darwin": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-iDV4ouxG+W2KP88Hgfl0u60SvJUAb5UQYw3A6+W3Hds=",
+        "narHash": "sha256-kAjswEybIIBiDMMurR4HpbV8yY/5MPp//O08WVyZvzw=",
         "type": "file",
-        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261123/legacyPackages.aarch64-darwin.json.min"
+        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261130/legacyPackages.aarch64-darwin.json.min"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261123/legacyPackages.aarch64-darwin.json.min"
+        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261130/legacyPackages.aarch64-darwin.json.min"
       }
     },
     "data-aarch64-linux": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-6rojPZVD9Wgw6qLSdw6HsP+VlSkusb8aVZEDCpzxUm4=",
+        "narHash": "sha256-Bs3Ruj2nhUUZW5xKaSaZmO9lOes+bNN3tsyC1X/4ywY=",
         "type": "file",
-        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261123/legacyPackages.aarch64-linux.json.min"
+        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261130/legacyPackages.aarch64-linux.json.min"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261123/legacyPackages.aarch64-linux.json.min"
+        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261130/legacyPackages.aarch64-linux.json.min"
       }
     },
     "data-x86_64-linux": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-yTuwcohysSX5+OsxyJdQWy7Ar+QxKPELvqnkc4+yRrU=",
+        "narHash": "sha256-tv1lfn0hVaZp7KA7AObMGbgVhv99oZ7Jqp8JbSJx958=",
         "type": "file",
-        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261123/legacyPackages.x86_64-linux.json.min"
+        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261130/legacyPackages.x86_64-linux.json.min"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261123/legacyPackages.x86_64-linux.json.min"
+        "url": "https://github.com/tomberek/fastpkgs/releases/download/data-20261130/legacyPackages.x86_64-linux.json.min"
       }
     },
     "flake-compat": {
@@ -54,17 +54,17 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795447017,
-        "narHash": "sha256-5qhGVyuCFdQjNfCZu5X0ACIrKGwRjQSJnh+cwd/6lDw=",
+        "lastModified": 1796055102,
+        "narHash": "sha256-iYZ3+q2ZKkt9lF+46HJR51ar7ICqN+5Q12odYSqw/DU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "f1f6df9b033fa8cb601bd5e79aae7d06c69d2a66",
+        "rev": "cdcd1232a977307365b3ca70ef923170ab091092",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "f1f6df9b033fa8cb601bd5e79aae7d06c69d2a66",
+        "rev": "cdcd1232a977307365b3ca70ef923170ab091092",
         "type": "github"
       }
     },
