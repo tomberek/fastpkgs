@@ -3,7 +3,7 @@
     url = "github:NixOS/flake-compat";
     flake = false;
   };
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/bfa16c535bd93bec20d41c97927ef1eac8790a43";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/a07fe8abbbb170b1be6b8c5b5bc9de424d540aa4";
 
   # Cache-status snapshots, hosted as release assets instead of committed to
   # the repo tree. Regenerate with scripts/scrape.sh, publish with
@@ -11,15 +11,15 @@
   # The "file+" prefix tells Nix to fetch this as a single flat file rather
   # than an archive to unpack.
   inputs.data-x86_64-linux = {
-    url = "file+https://github.com/tomberek/fastpkgs/releases/download/data-20261221/legacyPackages.x86_64-linux.json.min";
+    url = "file+https://github.com/tomberek/fastpkgs/releases/download/data-20261228/legacyPackages.x86_64-linux.json.min";
     flake = false;
   };
   inputs.data-aarch64-linux = {
-    url = "file+https://github.com/tomberek/fastpkgs/releases/download/data-20261221/legacyPackages.aarch64-linux.json.min";
+    url = "file+https://github.com/tomberek/fastpkgs/releases/download/data-20261228/legacyPackages.aarch64-linux.json.min";
     flake = false;
   };
   inputs.data-aarch64-darwin = {
-    url = "file+https://github.com/tomberek/fastpkgs/releases/download/data-20261221/legacyPackages.aarch64-darwin.json.min";
+    url = "file+https://github.com/tomberek/fastpkgs/releases/download/data-20261228/legacyPackages.aarch64-darwin.json.min";
     flake = false;
   };
 
